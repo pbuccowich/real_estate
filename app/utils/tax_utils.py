@@ -1,4 +1,4 @@
-def calculate_annual_property_tax(
+def get_annual_tax_burden(
     annual_revenue: float,
     annual_deductible_costs: float,
     tax_rate: float,
@@ -7,6 +7,9 @@ def calculate_annual_property_tax(
     building_value_percent: float = 0.80,
     depreciation_years: float = 27.5,
 ) -> float:
+    """
+    Income tax burden for a given year, if negative taxes are owed to me :)
+    """
 
     annual_depreciation = 0.0
     if allow_depreciation and home_value > 0:
