@@ -8,7 +8,6 @@ class FixedRates:
     closing_cost_rate: float = 0.015
     management_rate: float = 0.10
     management_turnover_rate: float = 0.15
-    turnover_frequency_months: int = 24
     home_insurance_rate: float = 0.005
     income_tax_rate: float = 0.24
     property_tax_rate: float = 0.0226
