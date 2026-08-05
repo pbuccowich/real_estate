@@ -25,3 +25,11 @@ class LoanInputs:
     loan_duration_years: int
     down_payment_percent: float
     interest_rate: float
+    pmi_rate: float = 0.05
+
+@dataclass
+class LoanOutputs:
+    monthly_payment: float
+    principal_paid: float
+    interest_paid: float
+    pmi_paid: float = 0.0
