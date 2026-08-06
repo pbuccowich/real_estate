@@ -19,4 +19,3 @@ def get_annual_tax_burden(
     taxable_income = annual_revenue - annual_deductible_costs - annual_depreciation
 
     return taxable_income * tax_rate
-
